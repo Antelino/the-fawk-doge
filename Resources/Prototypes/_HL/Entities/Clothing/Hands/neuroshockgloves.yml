@@ -11,7 +11,7 @@
   - type: StaminaDamageOnHit
     damage: 20
   - type: MeleeWeapon
-    attackRate: 1.5
+    attackRate: 1
     damage:
       types:
         Blunt: 0
